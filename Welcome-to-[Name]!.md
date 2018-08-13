@@ -1,1 +1,0 @@
-This mod adds a ton of new metals, alloys, and other ores! It also adds numerous dimensions, new mobs, and cool structure generation! Lastly, this mod adds awesome machines and multiblock structures, along with full integration with Tinker's Construct!
